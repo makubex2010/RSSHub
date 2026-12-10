@@ -1,3 +1,3 @@
-const rootUrl = 'https://www.age.tv';
+const rootUrl = 'https://www.agedm.io';
 
 export { rootUrl };
