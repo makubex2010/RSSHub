@@ -22,7 +22,7 @@ export const route: Route = {
     },
     radar: [
         {
-            source: ['agedm.io/update', 'agedm.io'],
+            source: ['agedm.io/update', 'agedm.io/'],
         },
     ],
     name: '最近更新',
