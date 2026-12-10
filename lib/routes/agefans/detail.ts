@@ -29,7 +29,10 @@ export const route: Route = {
 };
 
 async function handler(ctx) {
-    const response = await got(`${rootUrl}/detail/${ctx.req.param('id')}`);
+    const response = await got(`${rootUrl}/detail/${ctx.req.param('id')}`, {
+            retry: 1,
+            retryStatusCodes: [403],
+        });
     const $ = load(response.data);
 
     const ldJson = JSON.parse($('script[type="application/ld+json"]').text());
