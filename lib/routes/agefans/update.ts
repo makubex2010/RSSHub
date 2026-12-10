@@ -22,13 +22,13 @@ export const route: Route = {
     },
     radar: [
         {
-            source: ['agemys.org/update', 'agemys.org/'],
+            source: ['age.tv/update', 'age.tv/'],
         },
     ],
     name: '最近更新',
     maintainers: ['nczitzk'],
     handler,
-    url: 'agemys.org/update',
+    url: 'age.tv/update',
 };
 
 async function handler() {
