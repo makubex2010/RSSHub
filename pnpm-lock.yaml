@@ -18,6 +18,7 @@ overrides:
   rss-parser@3.13.0>xml2js: ^0.6.2
   safe-buffer: npm:@nolyfill/safe-buffer@^1
   safer-buffer: npm:@nolyfill/safer-buffer@^1
+  sanitize-html>htmlparser2: 10.1.0
   side-channel: npm:@nolyfill/side-channel@^1
 
 patchedDependencies:
@@ -11468,7 +11469,7 @@ snapshots:
     dependencies:
       deepmerge: 4.3.1
       escape-string-regexp: 4.0.0
-      htmlparser2: 12.0.0
+      htmlparser2: 10.1.0
       is-plain-object: 5.0.0
       launder: 1.7.1
       parse-srcset: 1.0.2
