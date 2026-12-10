@@ -33,7 +33,12 @@ export const route: Route = {
 
 async function handler() {
     const currentUrl = `${rootUrl}/update`;
-    const response = await got(currentUrl);
+    // AGEFans allows browser access but may reject direct datacenter requests.
+    // Retry 403 once; RSSHub's request wrapper marks the retry as proxy-preferred.
+    const response = await got(currentUrl, {
+            retry: 1,
+            retryStatusCodes: [403],
+        });
 
     const $ = load(response.data);
 
@@ -53,7 +58,10 @@ async function handler() {
         list,
         (item) =>
             cache.tryGet(item.link!, async () => {
-                const detailResponse = await got(item.link);
+                const detailResponse = await got(item.link, {
+            retry: 1,
+            retryStatusCodes: [403],
+        });
                 const content = load(detailResponse.data);
 
                 content('img').each((_, ele) => {
