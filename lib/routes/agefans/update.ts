@@ -22,7 +22,7 @@ export const route: Route = {
     },
     radar: [
         {
-            source: ['www.age.tv/update', 'www.age.tv/'],
+            source: ['www.age.tv/update', 'www.age.tv'],
         },
     ],
     name: '最近更新',
