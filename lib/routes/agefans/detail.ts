@@ -20,7 +20,7 @@ export const route: Route = {
     },
     radar: [
         {
-            source: ['www.age.tv/detail/:id'],
+            source: ['www.agedm.io/detail/:id'],
         },
     ],
     name: '番剧详情',
